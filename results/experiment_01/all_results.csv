@@ -1,0 +1,316 @@
+group,algorithm,source,file,vector_id,test,expected,actual,status,reason,input_bytes,output_bytes
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=0,encrypt,250327c674aaf477aef2675748cf6971,250327c674aaf477aef2675748cf6971,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=1,encrypt,60d20404af527d248d893ae495707d1a,60d20404af527d248d893ae495707d1a,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=2,encrypt,5ee2ba737d3f2a944b335a81f6653cce,5ee2ba737d3f2a944b335a81f6653cce,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=3,encrypt,b6ab2c7d906c9d9ec4c1498d2cbb5029,b6ab2c7d906c9d9ec4c1498d2cbb5029,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=4,encrypt,7a9a225d5f9a0ebfe0e69f371871a672,7a9a225d5f9a0ebfe0e69f371871a672,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=5,encrypt,ab1d40dda1798d56687892e2159decfd,ab1d40dda1798d56687892e2159decfd,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=6,encrypt,32b542c5f344cceceb460a02938d6b0c,32b542c5f344cceceb460a02938d6b0c,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=7,encrypt,70c7123fc819aa060ed2d3c159b6ea41,70c7123fc819aa060ed2d3c159b6ea41,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=8,encrypt,a42e5e5f6fb00a9f1206b302edbfd87c,a42e5e5f6fb00a9f1206b302edbfd87c,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=9,encrypt,34238023648185d7ef0cfcf5836e93cc,34238023648185d7ef0cfcf5836e93cc,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=0,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=2,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=4,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=5,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=7,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=1,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=2,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=3,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=4,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=5,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=1,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=3,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=6,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=8,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=9,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=10,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=11,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=12,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=13,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=14,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,0,verify+sign,TRUE|f9308a019258c31049344f85f89d5229b531c845836f99b08601f113bce036f9|e907831f80848d1069a5371b402410364bdf1c5f8307b0084c55f1ce2dca821525f66a4a85ea8b71e482a74f382d2ce5ebeee8fdb2172f477df4900d310536c0,TRUE|f9308a019258c31049344f85f89d5229b531c845836f99b08601f113bce036f9|e907831f80848d1069a5371b402410364bdf1c5f8307b0084c55f1ce2dca821525f66a4a85ea8b71e482a74f382d2ce5ebeee8fdb2172f477df4900d310536c0,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,1,verify+sign,TRUE|dff1d77f2a671c5f36183726db2341be58feae1da2deced843240f7b502ba659|6896bd60eeae296db48a229ff71dfe071bde413e6d43f917dc8dcf8c78de33418906d11ac976abccb20b091292bff4ea897efcb639ea871cfa95f6de339e4b0a,TRUE|dff1d77f2a671c5f36183726db2341be58feae1da2deced843240f7b502ba659|6896bd60eeae296db48a229ff71dfe071bde413e6d43f917dc8dcf8c78de33418906d11ac976abccb20b091292bff4ea897efcb639ea871cfa95f6de339e4b0a,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,2,verify+sign,TRUE|dd308afec5777e13121fa72b9cc1b7cc0139715309b086c960e18fd969774eb8|5831aaeed7b44bb74e5eab94ba9d4294c49bcf2a60728d8b4c200f50dd313c1bab745879a5ad954a72c45a91c3a51d3c7adea98d82f8481e0e1e03674a6f3fb7,TRUE|dd308afec5777e13121fa72b9cc1b7cc0139715309b086c960e18fd969774eb8|5831aaeed7b44bb74e5eab94ba9d4294c49bcf2a60728d8b4c200f50dd313c1bab745879a5ad954a72c45a91c3a51d3c7adea98d82f8481e0e1e03674a6f3fb7,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,3,verify+sign,TRUE|25d1dff95105f5253c4022f628a996ad3a0d95fbf21d468a1b33f8c160d8f517|7eb0509757e246f19449885651611cb965ecc1a187dd51b64fda1edc9637d5ec97582b9cb13db3933705b32ba982af5af25fd78881ebb32771fc5922efc66ea3,TRUE|25d1dff95105f5253c4022f628a996ad3a0d95fbf21d468a1b33f8c160d8f517|7eb0509757e246f19449885651611cb965ecc1a187dd51b64fda1edc9637d5ec97582b9cb13db3933705b32ba982af5af25fd78881ebb32771fc5922efc66ea3,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,4,verify,TRUE,TRUE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,5,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,6,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,7,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,8,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,9,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,10,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,11,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,12,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,13,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,14,verify,FALSE,FALSE,PASS,,32,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,15,verify+sign,TRUE|778caa53b4393ac467774d09497a87224bf9fab6f6e68b23086497324d6fd117|71535db165ecd9fbbc046e5ffaea61186bb6ad436732fccc25291a55895464cf6069ce26bf03466228f19a3a62db8a649f2d560fac652827d1af0574e427ab63,TRUE|778caa53b4393ac467774d09497a87224bf9fab6f6e68b23086497324d6fd117|71535db165ecd9fbbc046e5ffaea61186bb6ad436732fccc25291a55895464cf6069ce26bf03466228f19a3a62db8a649f2d560fac652827d1af0574e427ab63,PASS,,0,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,16,verify+sign,TRUE|778caa53b4393ac467774d09497a87224bf9fab6f6e68b23086497324d6fd117|08a20a0afef64124649232e0693c583ab1b9934ae63b4c3511f3ae1134c6a303ea3173bfea6683bd101fa5aa5dbc1996fe7cacfc5a577d33ec14564cec2bacbf,TRUE|778caa53b4393ac467774d09497a87224bf9fab6f6e68b23086497324d6fd117|08a20a0afef64124649232e0693c583ab1b9934ae63b4c3511f3ae1134c6a303ea3173bfea6683bd101fa5aa5dbc1996fe7cacfc5a577d33ec14564cec2bacbf,PASS,,1,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,17,verify+sign,TRUE|778caa53b4393ac467774d09497a87224bf9fab6f6e68b23086497324d6fd117|5130f39a4059b43bc7cac09a19ece52b5d8699d1a71e3c52da9afdb6b50ac370c4a482b77bf960f8681540e25b6771ece1e5a37fd80e5a51897c5566a97ea5a5,TRUE|778caa53b4393ac467774d09497a87224bf9fab6f6e68b23086497324d6fd117|5130f39a4059b43bc7cac09a19ece52b5d8699d1a71e3c52da9afdb6b50ac370c4a482b77bf960f8681540e25b6771ece1e5a37fd80e5a51897c5566a97ea5a5,PASS,,17,
+schnorr_bip340,Schnorr,BIP-340,test-vectors.csv,18,verify+sign,TRUE|778caa53b4393ac467774d09497a87224bf9fab6f6e68b23086497324d6fd117|403b12b0d8555a344175ea7ec746566303321e5dbfa8be6f091635163eca79a8585ed3e3170807e7c03b720fc54c7b23897fcba0e9d0b4a06894cfd249f22367,TRUE|778caa53b4393ac467774d09497a87224bf9fab6f6e68b23086497324d6fd117|403b12b0d8555a344175ea7ec746566303321e5dbfa8be6f091635163eca79a8585ed3e3170807e7c03b720fc54c7b23897fcba0e9d0b4a06894cfd249f22367,PASS,,100,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=0;Len=0,hash,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,PASS,,0,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=1;Len=8,hash,28969cdfa74a12c82f3bad960b0b000aca2ac329deea5c2328ebc6f2ba9802c1,28969cdfa74a12c82f3bad960b0b000aca2ac329deea5c2328ebc6f2ba9802c1,PASS,,1,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=2;Len=16,hash,5ca7133fa735326081558ac312c620eeca9970d1e70a4b95533d956f072d1f98,5ca7133fa735326081558ac312c620eeca9970d1e70a4b95533d956f072d1f98,PASS,,2,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=3;Len=24,hash,dff2e73091f6c05e528896c4c831b9448653dc2ff043528f6769437bc7b975c2,dff2e73091f6c05e528896c4c831b9448653dc2ff043528f6769437bc7b975c2,PASS,,3,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=4;Len=32,hash,b16aa56be3880d18cd41e68384cf1ec8c17680c45a02b1575dc1518923ae8b0e,b16aa56be3880d18cd41e68384cf1ec8c17680c45a02b1575dc1518923ae8b0e,PASS,,4,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=5;Len=40,hash,f0887fe961c9cd3beab957e8222494abb969b1ce4c6557976df8b0f6d20e9166,f0887fe961c9cd3beab957e8222494abb969b1ce4c6557976df8b0f6d20e9166,PASS,,5,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=6;Len=48,hash,eca0a060b489636225b4fa64d267dabbe44273067ac679f20820bddc6b6a90ac,eca0a060b489636225b4fa64d267dabbe44273067ac679f20820bddc6b6a90ac,PASS,,6,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=7;Len=56,hash,3fd877e27450e6bbd5d74bb82f9870c64c66e109418baa8e6bbcff355e287926,3fd877e27450e6bbd5d74bb82f9870c64c66e109418baa8e6bbcff355e287926,PASS,,7,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=8;Len=64,hash,963bb88f27f512777aab6c8b1a02c70ec0ad651d428f870036e1917120fb48bf,963bb88f27f512777aab6c8b1a02c70ec0ad651d428f870036e1917120fb48bf,PASS,,8,
+sha256_nist,SHA-256,NIST CAVP,SHA256ShortMsg.rsp,row=9;Len=72,hash,078da3d77ed43bd3037a433fd0341855023793f9afd08b4b08ea1e5597ceef20,078da3d77ed43bd3037a433fd0341855023793f9afd08b4b08ea1e5597ceef20,PASS,,9,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=0;Len=1304,hash,3c593aa539fdcdae516cdf2f15000f6634185c88f505b39775fb9ab137a10aa2,3c593aa539fdcdae516cdf2f15000f6634185c88f505b39775fb9ab137a10aa2,PASS,,163,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=1;Len=2096,hash,46500b6ae1ab40bde097ef168b0f3199049b55545a1588792d39d594f493dca7,46500b6ae1ab40bde097ef168b0f3199049b55545a1588792d39d594f493dca7,PASS,,262,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=2;Len=2888,hash,5f4e16a72d6c9857da0ba009ccacd4f26d7f6bf6c1b78a2ed35e68fcb15b8e40,5f4e16a72d6c9857da0ba009ccacd4f26d7f6bf6c1b78a2ed35e68fcb15b8e40,PASS,,361,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=3;Len=3680,hash,044d823532092c22a4b48181cfb2c796e1f5b98bcd713a21f70b5afcceef1d73,044d823532092c22a4b48181cfb2c796e1f5b98bcd713a21f70b5afcceef1d73,PASS,,460,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=4;Len=4472,hash,db593a375cb27df689cd78b5154949e5bc30094a05d704c0295d547385176662,db593a375cb27df689cd78b5154949e5bc30094a05d704c0295d547385176662,PASS,,559,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=5;Len=5264,hash,0599f88c429a3d4fcbb0206fa57e344121afdf8e56f78e3f5e61ba3bcf134ec6,0599f88c429a3d4fcbb0206fa57e344121afdf8e56f78e3f5e61ba3bcf134ec6,PASS,,658,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=6;Len=6056,hash,6c83f9b69754facc3155da93261ed99c38e4225e748e8ebcd04ed62719fa56db,6c83f9b69754facc3155da93261ed99c38e4225e748e8ebcd04ed62719fa56db,PASS,,757,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=7;Len=6848,hash,f574ac85532bc0c6c4e7614a2e084dbc49fbc474cda593144af28c5cc5f293f8,f574ac85532bc0c6c4e7614a2e084dbc49fbc474cda593144af28c5cc5f293f8,PASS,,856,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=8;Len=7640,hash,19636dfc80fef6d47c7ab8fa620909ccc387126cec56415c9a898f64be728515,19636dfc80fef6d47c7ab8fa620909ccc387126cec56415c9a898f64be728515,PASS,,955,
+sha256_nist,SHA-256,NIST CAVP,SHA256LongMsg.rsp,row=9;Len=8432,hash,3380c8dae5c0b68bb264b757e2451c21cbe2b899fe7a871ab1bae6041f48e7ad,3380c8dae5c0b68bb264b757e2451c21cbe2b899fe7a871ab1bae6041f48e7ad,PASS,,1054,
+x25519_rfc,X25519,RFC 7748,Section 5.2,1,scalar multiplication,c3da55379de9c6908e94ea4df28d084f32eccf03491c71f754b4075577a28552,c3da55379de9c6908e94ea4df28d084f32eccf03491c71f754b4075577a28552,PASS,,,
+x25519_rfc,X25519,RFC 7748,Section 5.2,2,scalar multiplication,95cbde9476e8907d7aade45cb4b873f88b595a68799fa152e6f8f7647aac7957,95cbde9476e8907d7aade45cb4b873f88b595a68799fa152e6f8f7647aac7957,PASS,,,
+x25519_rfc,X25519,RFC 7748,Section 6.1,exchange,public keys and shared secrets,8520f0098930a754748b7ddcb43ef75a0dbf3a0d26381af4eba4a98eaa9b4e6a|de9edb7d7b7dc1b4d35b61c2ece435373f8343c85b78674dadfc7e146f882b4f|4a5d9d5ba4ce2de1728e3bf480350f25e07e21c947d19e3376f09b3c1e161742|4a5d9d5ba4ce2de1728e3bf480350f25e07e21c947d19e3376f09b3c1e161742,8520f0098930a754748b7ddcb43ef75a0dbf3a0d26381af4eba4a98eaa9b4e6a|de9edb7d7b7dc1b4d35b61c2ece435373f8343c85b78674dadfc7e146f882b4f|4a5d9d5ba4ce2de1728e3bf480350f25e07e21c947d19e3376f09b3c1e161742|4a5d9d5ba4ce2de1728e3bf480350f25e07e21c947d19e3376f09b3c1e161742,PASS,,,
+aes128_fips,AES-128,FIPS 197,known-answer,1,single block,69c4e0d86a7b0430d8cdb78070b4c55a,69c4e0d86a7b0430d8cdb78070b4c55a,PASS,,16,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=1,roundtrip,True,True,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=2,roundtrip,True,True,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=3,roundtrip,True,True,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=4,roundtrip,True,True,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=1,roundtrip,True,True,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=2,roundtrip,True,True,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=3,roundtrip,True,True,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=4,roundtrip,True,True,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=1,roundtrip,True,True,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=2,roundtrip,True,True,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=3,roundtrip,True,True,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=4,roundtrip,True,True,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=1,roundtrip,True,True,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=2,roundtrip,True,True,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=3,roundtrip,True,True,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=4,roundtrip,True,True,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=1,roundtrip,True,True,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=2,roundtrip,True,True,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=3,roundtrip,True,True,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=4,roundtrip,True,True,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,1048576,1048592
+dh_demo,Diffie-Hellman,generated,,1,public values and shared secrets,8|19|2|2,8|19|2|2,PASS,,,
+x25519_generated,X25519+HKDF,generated,,1,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,1,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,1,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,2,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,2,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,2,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,3,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,3,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,3,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,4,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,4,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,4,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,5,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,5,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,5,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,6,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,6,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,6,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,7,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,7,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,7,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,8,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,8,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,8,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,9,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,9,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,9,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,10,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,10,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,10,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,11,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,11,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,11,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,12,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,12,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,12,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,13,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,13,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,13,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,14,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,14,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,14,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,15,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,15,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,15,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,16,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,16,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,16,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,17,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,17,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,17,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,18,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,18,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,18,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,19,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,19,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,19,modified message,False,False,PASS,,,
+x25519_generated,X25519+HKDF,generated,,20,same secret and derived key,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,20,valid signature,True,True,PASS,,,
+schnorr_generated,Schnorr,generated,,20,modified message,False,False,PASS,,,
+sha256_known,SHA-256,known answer,,abc,hash,ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad,ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad,PASS,,3,
+integrated,X25519+HKDF+AES-GCM,generated,,1,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,wrong key,InvalidTag,InvalidTag,PASS,,64,80

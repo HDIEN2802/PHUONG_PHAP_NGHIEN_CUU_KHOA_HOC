@@ -1,0 +1,72 @@
+group,algorithm,source,file,vector_id,test,expected,actual,status,reason,input_bytes,output_bytes
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=0,encrypt,250327c674aaf477aef2675748cf6971,250327c674aaf477aef2675748cf6971,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=1,encrypt,60d20404af527d248d893ae495707d1a,60d20404af527d248d893ae495707d1a,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=2,encrypt,5ee2ba737d3f2a944b335a81f6653cce,5ee2ba737d3f2a944b335a81f6653cce,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=3,encrypt,b6ab2c7d906c9d9ec4c1498d2cbb5029,b6ab2c7d906c9d9ec4c1498d2cbb5029,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=4,encrypt,7a9a225d5f9a0ebfe0e69f371871a672,7a9a225d5f9a0ebfe0e69f371871a672,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=5,encrypt,ab1d40dda1798d56687892e2159decfd,ab1d40dda1798d56687892e2159decfd,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=6,encrypt,32b542c5f344cceceb460a02938d6b0c,32b542c5f344cceceb460a02938d6b0c,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=7,encrypt,70c7123fc819aa060ed2d3c159b6ea41,70c7123fc819aa060ed2d3c159b6ea41,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=8,encrypt,a42e5e5f6fb00a9f1206b302edbfd87c,a42e5e5f6fb00a9f1206b302edbfd87c,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmEncryptExtIV128.rsp,PTlen=0;AADlen=0;Count=9,encrypt,34238023648185d7ef0cfcf5836e93cc,34238023648185d7ef0cfcf5836e93cc,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=0,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=2,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=4,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=5,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=7,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=1,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=2,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=3,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=4,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=128;Count=5,decrypt_valid,,,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=1,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=3,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=6,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=8,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=9,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=10,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=11,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=12,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=13,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes_gcm_nist,AES-GCM,NIST CAVP,gcmDecrypt128.rsp,PTlen=0;AADlen=0;Count=14,decrypt_invalid,InvalidTag,InvalidTag,PASS,,0,
+aes128_fips,AES-128,FIPS 197,known-answer,1,single block,69c4e0d86a7b0430d8cdb78070b4c55a,69c4e0d86a7b0430d8cdb78070b4c55a,PASS,,16,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=1,roundtrip,True,True,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=2,roundtrip,True,True,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=3,roundtrip,True,True,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=4,roundtrip,True,True,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=0;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,0,16
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=1,roundtrip,True,True,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=2,roundtrip,True,True,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=3,roundtrip,True,True,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=4,roundtrip,True,True,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=16;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,16,32
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=1,roundtrip,True,True,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=2,roundtrip,True,True,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=3,roundtrip,True,True,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=4,roundtrip,True,True,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=1024;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,1024,1040
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=1,roundtrip,True,True,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=2,roundtrip,True,True,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=3,roundtrip,True,True,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=4,roundtrip,True,True,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=65536;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,65536,65552
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=1,roundtrip,True,True,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=1,tampered tag,InvalidTag,InvalidTag,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=2,roundtrip,True,True,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=2,tampered tag,InvalidTag,InvalidTag,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=3,roundtrip,True,True,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=3,tampered tag,InvalidTag,InvalidTag,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=4,roundtrip,True,True,PASS,,1048576,1048592
+aes_gcm_generated,AES-GCM,generated,,bytes=1048576;trial=4,tampered tag,InvalidTag,InvalidTag,PASS,,1048576,1048592

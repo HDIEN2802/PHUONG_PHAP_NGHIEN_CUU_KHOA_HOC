@@ -1,0 +1,12 @@
+group,pass,fail,skip,pass_rate_pct
+aes_gcm_nist,30,0,0,100.0
+schnorr_bip340,19,0,0,100.0
+sha256_nist,20,0,0,100.0
+x25519_rfc,3,0,0,100.0
+aes128_fips,1,0,0,100.0
+aes_gcm_generated,40,0,0,100.0
+dh_demo,1,0,0,100.0
+x25519_generated,20,0,0,100.0
+schnorr_generated,40,0,0,100.0
+sha256_known,1,0,0,100.0
+integrated,140,0,0,100.0

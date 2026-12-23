@@ -1,0 +1,55 @@
+[
+  {
+    "file": "gcmtestvectors.zip",
+    "url": "https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Algorithm-Validation-Program/documents/mac/gcmtestvectors.zip",
+    "sha256": "f9fc479e134cde2980b3bb7cddbcb567b2cd96fd753835243ed067699f26a023",
+    "bytes": 9154174,
+    "checked_utc": "2026-12-23T16:50:42.213457+00:00",
+    "downloaded_utc": "2026-12-23T16:48:25.515811+00:00"
+  },
+  {
+    "file": "shabytetestvectors.zip",
+    "url": "https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Algorithm-Validation-Program/documents/shs/shabytetestvectors.zip",
+    "sha256": "929ef80b7b3418aca026643f6f248815913b60e01741a44bba9e118067f4c9b8",
+    "bytes": 4909729,
+    "checked_utc": "2026-12-23T16:50:42.430569+00:00",
+    "downloaded_utc": "2026-12-23T16:48:29.220114+00:00"
+  },
+  {
+    "file": "test-vectors.csv",
+    "url": "https://raw.githubusercontent.com/bitcoin/bips/master/bip-0340/test-vectors.csv",
+    "sha256": "34c9d1d9c3a88d524bc80778540dc43f8306ec249a7485293063c376db851c2d",
+    "bytes": 6892,
+    "checked_utc": "2026-12-23T16:50:42.470889+00:00",
+    "downloaded_utc": "2026-12-23T16:48:30.007054+00:00"
+  },
+  {
+    "file": "gcmEncryptExtIV128.rsp",
+    "archive": "gcmtestvectors.zip",
+    "sha256": "30156236f768b0d81e58a3e5bd3bd79ce294cf9ef0ba0a84cf7b869c89ebd9fd",
+    "bytes": 2930939
+  },
+  {
+    "file": "gcmDecrypt128.rsp",
+    "archive": "gcmtestvectors.zip",
+    "sha256": "0d1f98d0c9e176ede1f3e85484dd13de92c3436ca97df378ec3481e04c19a732",
+    "bytes": 2748606
+  },
+  {
+    "file": "SHA256ShortMsg.rsp",
+    "archive": "shabytetestvectors.zip",
+    "sha256": "75e1cb83994638481808e225b9eb0c1ebd0c232d952ac42b61abce6363be283c",
+    "bytes": 10299
+  },
+  {
+    "file": "SHA256LongMsg.rsp",
+    "archive": "shabytetestvectors.zip",
+    "sha256": "6fac36f37360bcf74ffcf4465c18e30d6d5a04cc90885b901fc3130c16060974",
+    "bytes": 426209
+  },
+  {
+    "file": "RFC 7748 sections 5.2, 6.1",
+    "url": "https://www.rfc-editor.org/rfc/rfc7748.html",
+    "representation": "public test vectors embedded in run_tests.py"
+  }
+]

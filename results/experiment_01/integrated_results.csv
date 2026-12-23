@@ -1,0 +1,141 @@
+group,algorithm,source,file,vector_id,test,expected,actual,status,reason,input_bytes,output_bytes
+integrated,X25519+HKDF+AES-GCM,generated,,1,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,1,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,2,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,3,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,4,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,5,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,6,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,7,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,8,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,9,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,10,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,11,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,12,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,13,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,14,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,15,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,16,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,17,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,18,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,19,wrong key,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,matching derived keys,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,different info labels,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,roundtrip,True,True,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,modified AAD,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,modified nonce,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,modified ciphertext,InvalidTag,InvalidTag,PASS,,64,80
+integrated,X25519+HKDF+AES-GCM,generated,,20,wrong key,InvalidTag,InvalidTag,PASS,,64,80
