@@ -1,4 +1,4 @@
-"""BIP-340 on secp256k1, for functional tests only (not constant-time)."""
+
 
 import hashlib
 
