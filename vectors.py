@@ -1,4 +1,4 @@
-"""Download and parse public cryptographic test vectors."""
+
 
 import argparse
 import hashlib
