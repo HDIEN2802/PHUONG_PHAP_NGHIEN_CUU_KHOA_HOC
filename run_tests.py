@@ -1,4 +1,4 @@
-"""Functional cryptographic tests with per-case CSV output."""
+
 
 import argparse
 import csv
